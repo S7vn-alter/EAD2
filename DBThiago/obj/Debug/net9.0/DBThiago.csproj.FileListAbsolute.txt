@@ -1,0 +1,5 @@
+C:\Users\h_romeu_pinto\Documents\DBThiago\obj\Debug\net9.0\DBThiago.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h_romeu_pinto\Documents\DBThiago\obj\Debug\net9.0\DBThiago.AssemblyInfoInputs.cache
+C:\Users\h_romeu_pinto\Documents\DBThiago\obj\Debug\net9.0\DBThiago.AssemblyInfo.cs
+C:\Users\h_romeu_pinto\Documents\DBThiago\obj\Debug\net9.0\DBThiago.csproj.CoreCompileInputs.cache
+C:\Users\h_romeu_pinto\Documents\DBThiago\obj\Debug\net9.0\DBThiago.csproj.AssemblyReference.cache

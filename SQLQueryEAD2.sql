@@ -1,0 +1,33 @@
+CREATE DATABASE LojaGames;
+GO
+
+USE LojaGames;
+GO
+
+
+CREATE TABLE Clientes (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nome NVARCHAR(150) NOT NULL,
+    Email NVARCHAR(150) NOT NULL UNIQUE,
+    Telefone NVARCHAR(20) NULL
+);
+
+
+CREATE TABLE Jogos (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nome NVARCHAR(200) NOT NULL,
+    Preco DECIMAL(10,2) NOT NULL,
+    Genero INT NOT NULL 
+);
+
+
+CREATE TABLE Compras (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    ClienteId INT NOT NULL,
+    JogoId INT NOT NULL,
+    DataCompra DATETIME NOT NULL DEFAULT GETDATE(),
+    Preco DECIMAL(10,2) NOT NULL,
+
+    FOREIGN KEY (ClienteId) REFERENCES Clientes(Id),
+    FOREIGN KEY (JogoId) REFERENCES Jogos(Id)
+);
